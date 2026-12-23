@@ -1,0 +1,186 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>AURORA 18 · All-electric hydrofoiling sailing yacht</title>
+  <meta name="description" content="An 18.8-metre hydrofoiling sailing yacht powered by wind, sun, and 640 kWh of solid-state storage." />
+  <meta name="theme-color" content="#080d14" />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23080d14'/%3E%3Cpath d='M17 5v20H6zM19.5 11 27 25h-7.500z' fill='%232dd4bf'/%3E%3C/svg%3E" />
+  <link rel="stylesheet" href="/src/style.css" />
+</head>
+<body>
+  <a class="skip" href="#book">Skip to booking</a>
+  <canvas id="scene" aria-label="3D model of the AURORA 18 yacht"></canvas>
+  <div class="scrim" aria-hidden="true"></div>
+
+  <header class="nav" id="nav">
+    <a class="brand" href="#hero" aria-label="AURORA, back to top">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12.500 2v19H2.500zM14.500 8.500 21.500 21h-7z" /></svg>
+      <span>AURORA</span>
+    </a>
+    <nav id="menu" aria-label="Main">
+      <a href="#architecture">Architecture</a>
+      <a href="#performance">Performance</a>
+      <a href="#after-dark">After dark</a>
+      <a href="#configure">Configure</a>
+    </nav>
+    <a class="btn btn-teal" href="#book">Book sea trial</a>
+    <button class="menu-btn" aria-expanded="false" aria-controls="menu">Menu</button>
+  </header>
+
+  <main>
+    <section id="hero" style="--len:230">
+      <div class="stage">
+        <div class="hero-head" data-fade="hero">
+          <p class="eyebrow">AURORA 18 · Series 1 · All-electric sailing</p>
+          <h1 class="display" id="hero-title">Silence arrives with the dawn. The ocean keeps its voice.</h1>
+        </div>
+        <div class="hero-foot" data-fade="hero">
+          <div>
+            <p class="body">An 18.8-metre hydrofoiling sailing yacht powered by wind, sun, and 640&nbsp;kWh of solid-state storage.</p>
+            <p class="cue"><i></i>Scroll to part the fog</p>
+          </div>
+          <div class="actions">
+            <a class="btn btn-teal btn-lg" href="#configure">Configure yacht</a>
+            <a class="btn btn-glass btn-lg" href="#architecture">See architecture</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="architecture" style="--len:380">
+      <div class="stage">
+        <div class="arch-head" data-fade="architecture">
+          <p class="eyebrow">01 · Architecture</p>
+          <h2 class="title">Five assemblies. One quiet hull.</h2>
+        </div>
+        <svg class="leaders" id="leaders" aria-hidden="true"></svg>
+        <ul class="callouts" id="callouts">
+          <li class="glass" data-part="solarSail" data-side="r"><h3>Solar sail</h3><p>92 m² rigid wing · 14.8 kW peak</p></li>
+          <li class="glass" data-part="cabin" data-side="l"><h3>Cabin</h3><p>Panoramic lounge · 3 berths</p></li>
+          <li class="glass" data-part="hull" data-side="r"><h3>Hull</h3><p>18.8 m carbon composite</p></li>
+          <li class="glass" data-part="batteryBank" data-side="l"><h3>Battery bank</h3><p>640 kWh solid-state keel pack</p></li>
+          <li class="glass" data-part="hydrofoils" data-side="r"><h3>Hydrofoils</h3><p>Retractable T-foils · 52% drag cut</p></li>
+        </ul>
+        <div class="inspect" id="inspect" data-fade="architecture">
+          <span>Exploded inspection</span>
+          <div class="track"><i id="inspect-bar"></i></div>
+          <output id="inspect-status">ASSEMBLED</output>
+        </div>
+      </div>
+    </section>
+
+    <section id="performance" style="--len:560">
+      <div class="stage">
+        <article class="chapter" data-ch="0">
+          <p class="eyebrow">02 · Acoustic signature</p>
+          <h2 class="title">Silent. Only water on carbon.</h2>
+          <p class="body">Twin direct-drive electric pods sit below the keel with no gearbox, no exhaust, and no vibration reaching the deck.</p>
+          <dl class="metrics"><div><dd>0<small>dB</small></dd><dt>engine noise</dt></div></dl>
+        </article>
+        <article class="chapter" data-ch="1">
+          <p class="eyebrow">03 · Hydro-regeneration</p>
+          <h2 class="title">Endless range on the wind.</h2>
+          <p class="body">Under sail, hydro-regeneration recharges the keel pack while cruising above the chop.</p>
+          <dl class="metrics"><div><dd>0</dd><dt>emissions</dt></div><div><dd>18<small>kn</small></dd><dt>foiling cruise</dt></div></dl>
+        </article>
+        <article class="chapter" data-ch="2">
+          <p class="eyebrow">04 · Solar sail</p>
+          <h2 class="title">Light. Every gust and sunbeam pays back.</h2>
+          <p class="body">Thin-film photovoltaic cells laminate directly into the rigid wing sail, turning bright crossings into stored reserve.</p>
+          <div class="telemetry glass">
+            <p><span>Solar harvest rate</span><strong><b id="harvest">0.0</b> kW</strong></p>
+            <div class="track"><i id="harvest-bar"></i></div>
+            <ul><li>92 m² sail array</li><li>24.6% capture efficiency</li><li>Four days full reserve</li></ul>
+          </div>
+        </article>
+        <div class="pills" data-fade="performance" role="group" aria-label="Performance chapters">
+          <button data-go="0">01 Silent</button><button data-go="1">02 Endless</button><button data-go="2">03 Light</button>
+        </div>
+      </div>
+    </section>
+
+    <section id="after-dark" style="--len:340">
+      <div class="stage">
+        <div class="dark-copy" data-fade="after-dark">
+          <p class="eyebrow">05 · After dark</p>
+          <h2 class="title">Day closes quietly. The cabin warms at 2700&nbsp;K.</h2>
+          <p class="body">No generator hum at midnight. Dimmed deck markers trace the cockpit while the stars carry the masthead.</p>
+        </div>
+        <div class="clock" data-fade="after-dark">
+          <time id="clock">19:46</time>
+          <div><span id="clock-label">Amber dusk</span><div class="track"><i id="clock-bar"></i></div></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="configure" style="--len:240">
+      <div class="stage">
+        <div class="config" data-fade="configure">
+          <p class="eyebrow">06 · Bespoke build</p>
+          <h2 class="title">Shape your hull. Drag to turn the vessel.</h2>
+          <form class="panel glass" id="config-form">
+            <fieldset>
+              <legend>Hull finish</legend>
+              <div class="swatches">
+                <label><input type="radio" name="hull" value="#e8edf2" data-name="Arctic White" checked /><i style="background:#e8edf2"></i><span>Arctic White</span></label>
+                <label><input type="radio" name="hull" value="#262b33" data-name="Basalt" /><i style="background:#262b33"></i><span>Basalt</span></label>
+                <label><input type="radio" name="hull" value="#1d3549" data-name="North Sea" /><i style="background:#1d3549"></i><span>North Sea</span></label>
+                <label><input type="radio" name="hull" value="#7c948f" data-name="Glacier Sage" /><i style="background:#7c948f"></i><span>Glacier Sage</span></label>
+              </div>
+            </fieldset>
+            <fieldset>
+              <legend>Sail pattern</legend>
+              <div class="patterns">
+                <label><input type="radio" name="sail" value="0" data-name="Carbon Grid" checked /><span>Carbon Grid</span></label>
+                <label><input type="radio" name="sail" value="1" data-name="Meridian Stripe" /><span>Meridian Stripe</span></label>
+                <label><input type="radio" name="sail" value="2" data-name="Monolith Slate" /><span>Monolith Slate</span></label>
+              </div>
+            </fieldset>
+            <div class="summary" aria-live="polite">
+              <p id="summary">Arctic White, Carbon Grid</p>
+              <p><b>22 kn</b><span>est. foiling speed</span></p>
+            </div>
+          </form>
+        </div>
+        <div class="drag-hint" data-fade="configure">
+          <button data-turn="-1" aria-label="Turn yacht left">←</button>
+          <span>Drag anywhere on the yacht to inspect 360</span>
+          <button data-turn="1" aria-label="Turn yacht right">→</button>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer id="book">
+    <div class="book-grid">
+      <div>
+        <p class="eyebrow">Private sea trial</p>
+        <h2 class="title">Hear the silence before the build slot closes.</h2>
+        <p class="body">Twelve Series 1 hulls are allocated for 2027 sea trials. Tell us where you sail and we will arrange a private morning on the water.</p>
+      </div>
+      <div class="form-wrap">
+        <form id="book-form" data-todo="connect booking endpoint">
+          <label>Full name<input name="name" autocomplete="name" required /></label>
+          <label>Email<input name="email" type="email" autocomplete="email" required /></label>
+          <label>Preferred harbor
+            <select name="harbor" required>
+              <option>San Francisco Bay</option><option>Newport, RI</option><option>Monaco</option><option>Auckland</option>
+            </select>
+          </label>
+          <button class="btn btn-teal btn-lg" type="submit">Request private sea trial</button>
+        </form>
+        <div class="done" id="done" tabindex="-1" hidden>
+          <svg viewBox="0 0 48 48" aria-hidden="true"><path d="M10 25l10 10 19-22" /></svg>
+          <h3>Request received<span id="done-name"></span>.</h3>
+          <p>Your preferred harbor is <b id="done-harbor"></b>. Your chosen build is <b id="done-build"></b>.</p>
+          <button class="link" id="again" type="button">Change details</button>
+        </div>
+      </div>
+    </div>
+    <div class="foot"><span>AURORA 18 · Series 1</span><span>A fictional yacht, made as a design concept.</span></div>
+  </footer>
+  <script type="module" src="/src/main.js"></script>
+</body>
+</html>
